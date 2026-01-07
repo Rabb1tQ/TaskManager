@@ -1,0 +1,11 @@
+[package]
+name = "task_manager"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sysinfo = "0.30"
+ratatui = "0.26"
+crossterm = "0.27"
+chrono = "0.4"
+signal-hook = "0.3"
